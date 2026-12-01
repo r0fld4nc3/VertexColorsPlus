@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "VertexColorsPlus"
-version = "0.3.2"
+version = "0.3.3"
 name = "Vertex Colors Plus"
 tagline = "A Blender add-on for easily applying vertex color"
 maintainer = "Ethan Simon-Law <ethan.simon.3d@gmail.com>"
