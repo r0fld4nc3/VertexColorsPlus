@@ -1,6 +1,5 @@
 import importlib
 
-
 module_names = (
     "ui",
     "operators",
@@ -19,7 +18,7 @@ def register():
         mod.register()
 
 def unregister():
-    for mod in modules:
+    for mod in reversed(modules):
         mod.unregister()
 
 
